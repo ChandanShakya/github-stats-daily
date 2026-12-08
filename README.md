@@ -1,16 +1,16 @@
 # GitHub Statistics for @ChandanShakya
-*Updated: December 07, 2026*
+*Updated: December 08, 2026*
 
 ## 📊 Statistics
 | Metric | Count |
 |--------|--------|
-| Total Contributions | 2887 |
-| Public Contributions | 2844 |
+| Total Contributions | 2910 |
+| Public Contributions | 2867 |
 | Private Contributions | 0 |
 | Stars Received | 5 |
 | Stars Given | 453 |
 | Total Issues | 347 |
-| Total PRs | 282 |
+| Total PRs | 284 |
 | Followers | 42 |
 | Following | 15 |
 
@@ -20,7 +20,7 @@
 
 ## 🏆 Achievements
 
-- 🔥 Longest Streak: 84 days
+- 🔥 Longest Streak: 85 days
 - 👥 New Followers (avg): 42 per year
 - 📅 First Contribution: Dec 07, 2025
 - ⭐ Most Starred: mary-ui-starter-kit (5 stars)
