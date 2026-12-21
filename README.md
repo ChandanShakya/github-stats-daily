@@ -1,14 +1,14 @@
 # GitHub Statistics for @ChandanShakya
-*Updated: December 20, 2026*
+*Updated: December 21, 2026*
 
 ## 📊 Statistics
 | Metric | Count |
 |--------|--------|
-| Total Contributions | 2938 |
-| Public Contributions | 2893 |
+| Total Contributions | 2866 |
+| Public Contributions | 2821 |
 | Private Contributions | 0 |
 | Stars Received | 5 |
-| Stars Given | 453 |
+| Stars Given | 452 |
 | Total Issues | 348 |
 | Total PRs | 289 |
 | Followers | 41 |
